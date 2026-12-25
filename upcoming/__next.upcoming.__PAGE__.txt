@@ -1,0 +1,30 @@
+1:"$Sreact.fragment"
+2:"static/chunks/500-4af1453abe7ff604.js"
+3:"static/chunks/app/layout-c60b524655b91543.js"
+4:I[6891,["500","$2","177","$3"],"default"]
+5:I[7121,[],""]
+6:I[4581,[],""]
+d:"static/chunks/app/upcoming/page-2cdd9aad59e56787.js"
+e:I[8500,["500","$2","777","$d"],""]
+f:I[484,[],"OutletBoundary"]
+10:"$Sreact.suspense"
+13:"ViewportBoundary"
+14:I[484,[],"$13"]
+15:"MetadataBoundary"
+16:I[484,[],"$15"]
+:HL["/_next/static/css/1de6be775fd46473.css","style"]
+:HL["/The%20roads%20We%20Won%E2%80%99t%20Take%20.jpg","image"]
+8:X
+b:X
+b:C
+c:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[[["$","section",null,{"className":"detail","children":[["$","img",null,{"src":"/The%20roads%20We%20Won%E2%80%99t%20Take%20.jpg","alt":"The Roads We Won’t Take cover"}],["$","div",null,{"children":[["$","small",null,{"children":"Coming soon"}],["$","h1",null,{"children":"The Roads We Won’t Take"}],["$","p",null,{"children":"Sarah leaves the porch light on for Eric every evening. After fifteen years of hiding his past, he risks losing the family he meant to protect."}],["$","$Le",null,{"className":"pill","href":"/books/","children":["$","span",null,{"children":"Browse published books"}]}]]}]]}],["$","section",null,{"children":[["$","h2",null,{"children":"More by Michael"}],["$","div",null,{"className":"grid","children":[["$","$Le","caged",{"href":"/books/caged/","children":[["$","div",null,{"className":"cover","children":["$","img",null,{"loading":"lazy","src":"/Caged.jpg","alt":""}]}],["$","div",null,{"className":"book-info","children":[["$","small",null,{"children":["The Possession Series",[["$","br",null,{}],"Book ",1]]}],["$","h3",null,{"children":"Caged"}],["$","span",null,{"children":"View book"}]]}]]}],["$","$Le","darkest",{"href":"/books/darkest/","children":[["$","div",null,{"className":"cover","children":["$","img",null,{"loading":"lazy","src":"/Darkest.jpg","alt":""}]}],["$","div",null,{"className":"book-info","children":[["$","small",null,{"children":["The Possession Series",[["$","br",null,{}],"Book ",2]]}],["$","h3",null,{"children":"Darkest"}],["$","span",null,{"children":"View book"}]]}]]}],["$","$Le","unleashed",{"href":"/books/unleashed/","children":[["$","div",null,{"className":"cover","children":["$","img",null,{"loading":"lazy","src":"/unleashed.jpg","alt":""}]}],["$","div",null,{"className":"book-info","children":[["$","small",null,{"children":["The Possession Series",[["$","br",null,{}],"Book ",3]]}],["$","h3",null,{"children":"Unleashed"}],["$","span",null,{"children":"View book"}]]}]]}]]}],["$","$Le",null,{"className":"pill","href":"/books/","children":["$","span",null,{"children":"All books"}]}]]}]],null,["$","$Lf",null,{"children":["$","$10",null,{"name":"Next.MetadataOutlet","children":"$@11"}]}]]}],"p":"$@12","v":null,"s":"$8"}}]]
+9:[["children",{"s":"upcoming","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@a","v":"$b","s":"$8"},"c":"$Qc"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/1de6be775fd46473.css","precedence":"next"}]],["$","html",null,{"lang":"en","data-scroll-behavior":"smooth","children":["$","body",null,{"children":["$","$L4",null,{"legacy":{"about":"/about/","books":"/books/","upcoming":"/upcoming/","book-caged":"/books/caged/","book-darkest":"/books/darkest/","book-unleashed":"/books/unleashed/","book-fall-of-the-watchers":"/books/fall-of-the-watchers/","book-the-shattering-of-babel":"/books/the-shattering-of-babel/","book-battle-for-sacred-ground":"/books/battle-for-sacred-ground/","book-baseball-college-and-the-toad-from-hell":"/books/baseball-college-and-the-toad-from-hell/"},"apple":"https://books.apple.com/us/artist/michael-periman/1845879412","store":"https://www.barnesandnoble.com/search?q=Michael%20Periman","children":["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]}]}]}]]}],"p":"$@7","v":null,"s":"$8"},"c":"$Q9"},"h":{"r":["$","$1","h",{"children":[null,["$","$L14",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L16",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$10",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"The Roads We Won’t Take | Michael Periman"}],["$","meta","1",{"name":"description","content":"Sarah leaves the porch light on for Eric every evening. After fifteen years of hiding his past, he risks losing the family he meant to protect."}]]}]}],null]}],null]}],"p":"$@17","v":null,"s":"$8"}},"u":"$@18","b":"-5aZ8jEtTeSDeaqAnl0o-"}
+11:null
+8:300
+18:true
+8:C
+a:"$undefined"
+7:"$undefined"
+17:"$undefined"
+12:"$undefined"
